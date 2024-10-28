@@ -1,0 +1,185 @@
+{
+  "main": {
+    "id": "6a14ba163097665f",
+    "type": "split",
+    "children": [
+      {
+        "id": "494c7afefd061eb6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8892024646809ab4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "819f34325664ae8c",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e3e995ee2a43e0a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b4ac4af7afc4cc68",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "99add51fa1ef2d76",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ab55fef52433d87b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d77c795a54448c56",
+    "type": "split",
+    "children": [
+      {
+        "id": "823b32e7a06cf5f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fea0d33b3a95c6c7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Privacy Policy/en_US/Version History/Sokora_Privacy Policy_09102024.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Sokora_Privacy Policy_09102024"
+            }
+          },
+          {
+            "id": "61d7b6779f3b4445",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Privacy Policy/en_US/Version History/Sokora_Privacy Policy_09102024.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Sokora_Privacy Policy_09102024"
+            }
+          },
+          {
+            "id": "8d271a2b7387fad1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9a04dbb5731982a8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Privacy Policy/en_US/Version History/Sokora_Privacy Policy_09102024.pdf"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Sokora_Privacy Policy_09102024"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "8892024646809ab4",
+  "lastOpenFiles": [
+    "Terms of Service/en_US/Sokora_Terms of Service.md",
+    "Terms of Service/nl_NL/Sokora_Algemene Voorwaarden.md",
+    "Terms of Service/es_ES/Sokora_Términos del Servicio.md",
+    "Privacy Policy/en_US/Sokora_Privacy Policy.md",
+    "Terms of Service/en_US/~$kora_Terms_of_Service.old.docx",
+    "Terms of Service/nl_NL/Sokora_Algemene_Voorwaarden.old.docx",
+    "Terms of Service/es_ES/Sokora_Términos del Servicio.old.docx",
+    "Terms of Service/es_ES/Sokora_Terminos del Servicio.md",
+    "Terms of Service/es_ES/tst.docx",
+    "Terms of Service/es_ES/Sokora_Terminos del Servicio.docx",
+    "Terms of Service/en_US/Sokora_Terms_of_Service.old.docx",
+    "Privacy Policy/en_US/Sokora_Privacy Policy.old.docx",
+    "Privacy Policy/en_US/old.docx",
+    "Untitled.canvas",
+    "2024-10-28.md",
+    "Privacy Policy/en_US/Version History/Sokora_Privacy Policy_09102024.pdf",
+    "Privacy Policy/en_US/test.md"
+  ]
+}
