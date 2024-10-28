@@ -22,20 +22,15 @@ You agree to this Policy by using any of our Services, as mentioned in our Terms
 <!-- START(Information Collected) -->
 ## What information we collect of you
 When you use our Services, we will collect the following data of you:
-
 - The account credentials of all Platforms you provided to us when logging in
 - Your e-mail adress
 - Your phone number
 - Your date of birth
-
 This data will be used for logging in and verificational purposes.
-
 Additionally, we may collect the following data:
-
 - All of the Content you create on our Platforms, be it in a public or private space
 - The actions you do when on our Platforms or when using the Bot
 - Your IP adress
-
 We only collect this data when asked to do so by any authority, like your local government.
 <!-- END(Information Collected) -->
 

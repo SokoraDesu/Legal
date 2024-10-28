@@ -13,6 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Privacy Policy/en_US/Sokora_Privacy Policy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sokora_Privacy Policy"
+            }
+          }
+        ]
+      },
+      {
+        "id": "f4193983c75e8fa3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2f631419a3aaba07",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "README.md",
                 "mode": "source",
                 "source": false
@@ -162,24 +182,27 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "8892024646809ab4",
+  "active": "2f631419a3aaba07",
   "lastOpenFiles": [
+    "Privacy Policy/es_ES/Sokora_Política de Privacidad.md",
+    "Privacy Policy/es_ES/Version History/Sokora_Política de Privacidad_09102024.pdf",
+    "Privacy Policy/en_US/Version History/Sokora_Privacy Policy_09102024.pdf",
+    "Privacy Policy/en_US/Sokora_Privacy Policy.md",
+    "README.md",
+    "Privacy Policy/es_ES/Version History",
+    "Privacy Policy/es_ES/Nieuwe map",
+    "Privacy Policy/es_ES/Sokora_Política de Privacidad.old.docx",
+    "Privacy Policy/es_ES",
+    "Privacy Policy/e_ES",
+    "Privacy Policy/Nieuwe map",
     "Terms of Service/en_US/Sokora_Terms of Service.md",
     "Terms of Service/nl_NL/Sokora_Algemene Voorwaarden.md",
     "Terms of Service/es_ES/Sokora_Términos del Servicio.md",
-    "Privacy Policy/en_US/Sokora_Privacy Policy.md",
     "Terms of Service/en_US/~$kora_Terms_of_Service.old.docx",
     "Terms of Service/nl_NL/Sokora_Algemene_Voorwaarden.old.docx",
-    "Terms of Service/es_ES/Sokora_Términos del Servicio.old.docx",
     "Terms of Service/es_ES/Sokora_Terminos del Servicio.md",
-    "Terms of Service/es_ES/tst.docx",
-    "Terms of Service/es_ES/Sokora_Terminos del Servicio.docx",
-    "Terms of Service/en_US/Sokora_Terms_of_Service.old.docx",
-    "Privacy Policy/en_US/Sokora_Privacy Policy.old.docx",
-    "Privacy Policy/en_US/old.docx",
     "Untitled.canvas",
     "2024-10-28.md",
-    "Privacy Policy/en_US/Version History/Sokora_Privacy Policy_09102024.pdf",
     "Privacy Policy/en_US/test.md"
   ]
 }
