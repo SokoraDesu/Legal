@@ -34,8 +34,8 @@ esta Política, tal y como mencionan nuestros Términos del Servicio.
 <!-- START(Information Collected) -->
 ## Qué información recopilamos sobre ti
 
-Cuando tú usas nuestros Servicios, recopilaremos los siguientes datos
-sobre ti:
+Cuando usted usa nuestros Servicios, recopilaremos los siguientes datos
+sobre usted:
 -   Las credenciales de las cuentas de todas las Plataformas que nos proveas cuando inicies sesión.
 -   Su dirección de correo-e.
 -   Su número de teléfono.
@@ -62,7 +62,7 @@ información que nos provees al usar nuestra Plataforma: su contenido,
 sus acciones, y su dirección IP. Vamos a explicar todos los propósitos
 para recopilar sus datos a continuación.
 
--   Para proveerle nuestros servicios a usted: si utiliza un comando de nuestro Bot, necesitamos procesar cierta información sobre usted para que el Bot funcione correctamente, como su nombre de usuario que se mostrará al Bot, y algunas credenciales públicamente disponibles en su cuenta. Si utiliza el Panel, necesitaremos recopilar alguna información para que tú puedas tener la capacidad de iniciar sesión y realizar ciertas actividades y acciones.
+-   Para proveerle nuestros servicios a usted: si utiliza un comando de nuestro Bot, necesitamos procesar cierta información sobre usted para que el Bot funcione correctamente, como su nombre de usuario que se mostrará al Bot, y algunas credenciales públicamente disponibles en su cuenta. Si utiliza el Panel, necesitaremos recopilar alguna información para que usted pueda tener la capacidad de iniciar sesión y realizar ciertas actividades y acciones.
 -   Para fines de moderación y seguridad de la comunidad: Usamos su información para ayudar a nuestras Plataformas y a la propia Plataforma Sokora a encontrar cualquier información que se encuentre en violación de nuestros Términos del Servicio, o los Términos del Servicio de cualquier Plataforma en la que nuestro Bot pueda ser usado. Cuando recibamos cualquier reporte de una autoridad local o de cualquier otro tipo, puede que usemos su información para proveérsela a ellos.
 -   Para ponernos en contacto contigo: Cuando cree su cuenta en el Panel, necesitamos poder contactarle para cualquier cosa que pueda suceder con su cuenta, o con fines de verificación. Puede que también reciba mensajes sobre una actualización en nuestras políticas, como una actualización a nuestros Términos o Política de Privacidad. Usted también puede contactarnos si tiene cualquier problema con nuestros Servicios o cualquier otra pregunta o inquietud.
 <!-- END(Use of your Information) -->
