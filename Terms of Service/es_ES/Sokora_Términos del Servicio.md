@@ -26,23 +26,23 @@ referenciados como \"(Los) productos\"*), usted está de acuerdo con
 estos Términos.
 <!-- END -->
 
-<!-- START(%Minors) -->
+<!-- START(Minors) -->
 ## Nuestra Política respecto a los menores
 
 Al usar nuestros Servicios, usted acepta tener al menos 13 años de edad.
-Si redise en Austria, Bulgaria, Chile, Colombia, Croacia, Chipre,
-República Checa, Francia, Alemania, Grecia, Hungría, Irlanda, Italoa,
+Si reside en Austria, Bulgaria, Chile, Colombia, Croacia, Chipre,
+República Checa, Francia, Alemania, Grecia, Hungría, Irlanda, Italia,
 Lituania, Luxemburgo, Los Países Bajos, incluidos los Países Bajos
 Caribeños, Perú, Polonia, Rumanía, San Marino, Serbia, República de
 Corea (Corea del Sur), Eslovaquia, Eslovenia, España, Vietnam o
 Venezuela, usted acepta tener la edad mínima que las leyes de su país
 estipulan como necesaria para hacer uso de nuestro producto.
-<!-- END(%Minors) -->
+<!-- END(Minors) -->
 
-<!-- START(%Services) -->
+<!-- START(Services) -->
 ## Nuestros Servicios
 
-Sokora ofrece mútliples Servicios. Para usar el Bot, debe usted iniciar
+Sokora ofrece múltiples Servicios. Para usar el Bot, debe usted iniciar
 sesión en el Sitio web usando el Panel de control. Al utilizar el Panel
 de control de Sokora, usted nos proporciona y acepta que utilicemos la
 siguiente información:
@@ -54,7 +54,7 @@ Esta información es utilizada únicamente con fines de verificación y
 registro. Nosotros nunca venderemos ninguna de la información
 previamente mencionada a terceras partes.
 
-<!--START(%Content) -->
+<!--START(Content) -->
 ### Contenido en los Servicios
 
 Todo lo que usted suba a las siguientes Plataformas: Discord, Guilded,
@@ -86,10 +86,10 @@ de las Plataformas (soportadas).
 No asuminos responsabilidad alguna sobre cualquier extensión hecha con
 Sokora, y es su propia decisión el tomar parte o no en cualquier espacio
 que haga uso de extensiones.
-<!-- END(%Content) -->
-<!-- END(%Services) -->
+<!-- END(Content) -->
+<!-- END(Services) -->
 
-<!-- START(%Developers) -->
+<!-- START(Developers) -->
 ## Desarrolladores
 
 Si usted en un desarrollador que forme parte del Programa de Desarrollo
@@ -114,18 +114,18 @@ de la extensión.
 
 No debe realizar ingenieria inversa de ningún tipo a ninguno de nuestros
 Servicios, salvo que dispongas de autorización expresa de Sokora.
-<!-- END(%Developers) -->
+<!-- END(Developers) -->
 
-<!--START(%Copyright) -->
+<!--START(Copyright) -->
 ## Copyright
 
 Nosotros respetamos a nuestros usuarios y nunca usaremos ningún
 contenido de los usuarios salvo que recibamos autorización expresa de
 ellos mismos. Esperamos y motivamos a nuestros usuarios a hacer lo
 mismo.
-<!-- END(%Copyright) -->
+<!-- END(Copyright) -->
 
-<!-- START(%Prohibited Activities) -->
+<!-- START(Prohibited Activities) -->
 ## Actividades prohibidas
 
 Debe seguir las leyes de su región cuando publiques un contenido suyo
@@ -144,9 +144,9 @@ y/o ilegales cualesquiera. Esto incluye pero no se limita a:
 
 Si encuentras a alguien quebrantando estas Pautas, por favor contáctanos
 por correo o por correo-e (véase \"Contacto\")
-<!-- END(%Prohibited Activities) -->
+<!-- END(Prohibited Activities) -->
 
-<!-- START(%Termination) -->
+<!-- START(Termination) -->
 ## Terminación de su uso
 
 Si usted quiere dejar de utilizar Sokora, puede desconectar sus cuentas
@@ -160,27 +160,27 @@ tiene Sokora en ningún espacio y no ha iniciado sesión por dos (2) años.
 Si esto sucede o está a punto de suceder, le enviaremos un correo-e con
 más información. Si cree que cometimos un error, puede contactarnos en
 cualquier momento. Véase \"Conacto\" para más información.
-<!-- END(%Termination) -->
+<!-- END(Termination) -->
 
-<!-- START(%"AS-IS") -->
+<!-- START("AS-IS") -->
 ## Servicio "TAL CUAL"
 
 **Sokora no ofrece garantías expresas ni implícitas sobre los Servicios.
 Nuestros Servicios se proporcionan \"TAL CUAL\". Renunciamos a todas las
 garantías implícitas, incluyendo cualquier garantía de comerciabilidad y
 de adecuación para un propósito específico.**
-<!-- END(%"AS-IS") -->
+<!-- END("AS-IS") -->
 
-<!-- START(%Limitation of Liability) -->
+<!-- START(Limitation of Liability) -->
 ## Limitación de Responsabilidad
 
 **Sokora no excluye la responsabilidad cuando esté prohibido. En países
 donde estas formas de limitación están prohibidas, solo seremos
-responsables por ti y tu pérdida.**
+responsables por usted y su pérdida.**
 
 **La información en nuestros Servicios se proporciona únicamente con
 fines informativos. No se debe tomar responsabilidad por esta
-información. Cualquier información en la que confíes será bajo tu propio
+información. Cualquier información en la que confíes será bajo su propio
 riesgo.**
 
 **En países donde se permite la limitación de responsabilidad, Sokora no
@@ -192,15 +192,15 @@ proporcionado por Sokora.**
 
 **Excepto por las causas de responsabilidad que no podemos excluir
 conforme a la ley como se describe arriba, limitamos nuestra
-responsabilidad hacia ti a la cantidad que nos pagaste tres (3) meses
-antes de que presentaste una reclamación; o 100 USD (o el equivalente en
-tu moneda local) si la cantidad es mayor que eso.**
+responsabilidad hacia usted a la cantidad que nos pagara tres (3) meses
+antes de que presentase una reclamación; o 100 USD (o el equivalente en
+su moneda local) si la cantidad es mayor que eso.**
 
 **No somos responsables por el comportamiento de ninguno de nuestros
 usuarios.**
-<!-- END(%Limitation of Liability) -->
+<!-- END(Limitation of Liability) -->
 
-<!-- START(%Disputes) -->
+<!-- START(Disputes) -->
 ## Resolución de disputas entre usted y Sokora
 
 Actualmente, cualquier hipotética disputa entre usted y The Sokora
