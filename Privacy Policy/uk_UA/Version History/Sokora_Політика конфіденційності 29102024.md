@@ -1,7 +1,3 @@
-Here's the translation of the Privacy Policy into Ukrainian:
-
----
-
 <!-- START -->
 # Політика конфіденційності
 <small>Останнє оновлення: 09/10/24</small>
