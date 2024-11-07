@@ -2,10 +2,10 @@
 # Terms of Service
 <small>Last updated: 26/08/24</small>
 
+<!-- START -->
 Throughout these terms, The Sokora Organization LLP will be referred to
 as "we", "us", "our/ours" or "Sokora".
 
-<!-- START -->
 The Privacy Policy of Sokora and the Chiissu Universal Community
 guidelines can be found at the following links, respectively:
 <https://sokora.org/privacy> and <https://chiissu.org/guidelines>.
@@ -200,4 +200,3 @@ Kazakhstan
 
 For other purposes, you can send an e-mail to: <info@sokora.org>
 <!-- END(Contact) -->
-<!-- END -->

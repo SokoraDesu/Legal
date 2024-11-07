@@ -1,8 +1,7 @@
-<!-- START -->
 # Privacy Policy
 <small>Last updated: 9/10/24</small>
 
-<!-- START -->
+<!-- START START -->
 Throughout this Policy, The Sokora Organization Kazakhstan will be referred to as “we”, “us”, “our/ours” or “Sokora”. 
 
 The Terms of Sokora and the Chiissu Universal Community guidelines can be found at the following links, respectively: <https://sokora.org/terms> and <https://chiissu.org/guidelines>. 
@@ -10,7 +9,7 @@ The Terms of Sokora and the Chiissu Universal Community guidelines can be found 
 A PDF copy of this document can be downloaded at <https://sokora.org/privacy?download=true&language=en_US>. 
 
 This document is also available in German, French, Spanish, Dutch, Ukrainian, Afrikaans, Hindi and Urdu. 
-<!-- END -->
+<!-- END START -->
 
 <!-- START(Introduction) -->
 ## Introduction
@@ -69,4 +68,3 @@ We will delete your data when one of the following applies:
 - If we are supposed to do so due to legal obligations.
 - If you delete your account on the Dashboard or leave all servers where our Bot is in.
 <!-- END(Retention) -->
-<!-- END -->

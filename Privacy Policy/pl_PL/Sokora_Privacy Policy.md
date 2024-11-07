@@ -1,8 +1,9 @@
-<!-- START -->
+
 # ﻿Polityka prywatności
 
 <small>Ostatnia aktualizacja: 9/10/24</small>
 
+<!-- START START -->
 W niniejszej Polityce - “Sokora Kazakhstan Organization”, będzie określana jako: “my”, “nas”, “nasz/nasza” lub “Sokora”.
 
 Regulamin Sokora i wytyczne “Chiissu Universal Community” można odnaleźć kolejno, pod następującymi linkami: <https://sokora.org/terms> oraz <https://chiissu.org/guidelines>. 
@@ -10,7 +11,7 @@ Regulamin Sokora i wytyczne “Chiissu Universal Community” można odnaleźć 
 Kopia .PDF tego dokumentu – możliwa do pobrania na stronie: <https://sokora.org/privacy?download=true&language=pl_PL>
 
 Dokument ten, również zostaje udostępniony w językach: Niemiecki, Francuski, Hiszpański, Holenderski, Ukraiński, “Afrikaans”, Hindi oraz Urdu.
-<!-- END -->
+<!-- END START -->
 
 <!-- START(Introduction) -->
 ## Wprowadzenie
@@ -76,4 +77,3 @@ Wykasujemy wasze dane - w razie wystąpienia chociaż jednej z poniżej podanych
 - Jeżeli będziemy musieli to zrobić, ze względu na zobowiązania prawne.
 - Jeżeli usuniesz swoje konto na ”Dashboard” lub opuścisz wszelkie serwery, na których nasz Bot się znajduje.
 <!-- END(Retention) -->
-<!-- END -->

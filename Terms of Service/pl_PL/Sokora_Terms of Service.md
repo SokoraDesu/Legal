@@ -1,10 +1,11 @@
-<!-- START -->
+
 # Warunki świadczenia usług
 <small>Ostatnia aktualizacja: 26/08/2024</small>
 
+
+<!-- START START -->
 W niniejszych warunkach - “Sokora Organization LLP” będzie określana jako: “my”, “nas”, “nasz/nasza” lub “Sokora”.
 
-<!-- START -->
 Polityka Prywatności Sokora i Uniwersalne wytyczne społeczności “Chiissu”, można odnaleźć kolejno - pod następującymi linkami: <https://sokora.org/privacy> oraz <https://chiissu.org/guidelines> 
 
 Kopia .PDF tego dokumentu – możliwa do pobrania na stronie: <https://sokora.org/terms?download=true&language=pl_PL>
@@ -12,7 +13,7 @@ Kopia .PDF tego dokumentu – możliwa do pobrania na stronie: <https://sokora.o
 Dokument ten, również zostaje udostępniony w językach: Niemiecki, Francuski, Hiszpański, Holenderski, Ukraiński, “Afrikaans”, hindu oraz Urdu.
 
 Za pośrednictwem niniejszych “Warunków świadczenia usług” *(później określonych jako “Zasady”)*, wypełniamy nasze prawne zobowiązania. Przez wykorzystywanie naszej strony internetowej, Bota lub korzystając z któregokolwiek z obsługiwanych przez nas produktów *(zwanych później jako “Usługi”)* wyrażasz zgodę na poniższe warunki.
-<!-- END -->
+<!-- END START -->
 
 <!-- START(Minors) -->
 ## Nasza polityka, dotycząca nieletnich
@@ -127,5 +128,3 @@ Kazakhstan
 
 W innych celach - można wysłać E-maila na ten adres: <info@sokora.org>
 <!-- END(Contact) -->
-<!-- END -->
-

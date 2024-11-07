@@ -1,12 +1,12 @@
-<!-- START -->
 
 # Algemene Voorwaarden
 <small>Voor het laatst geüpdatet op: 26/08/24</small>
 
+
+<!-- START START -->
 In deze Algemene Voorwaarden zal The Sokora Organization LLP aangeduid
 worden als "wij", "ons/onze" of "Sokora".
 
-<!-- START -->
 Het Privacybeleid van Sokora en de Algemene Gebruikersrichtlijnen van
 Chiissu kunnen respectievelijk op de volgende websites gevonden worden:
 <https://sokora.org/privacy> en <https://chiissu.org/guidelines>.
@@ -23,7 +23,7 @@ Door middel van deze Algemene Voorwaarden (hierna aangeduid als
 onze Website, Bot of enig ander product dat gemaakt is door ons of dat
 geëxploiteerd wordt door ons (hierna aangeduid als "(de) Diensten"),
 gaat u akkoord met deze Voorwaarden.
-<!-- END -->
+<!-- END START -->
 
 <!-- START(Minderjarigen) -->
 ## Ons beleid met betrekking tot minderjarigen 
@@ -211,4 +211,3 @@ Kazachstan
 
 Voor andere doeleinden kunt u een e-mail sturen naar: <info@sokora.org>
 <!-- END(Contact) -->
-<!-- END -->

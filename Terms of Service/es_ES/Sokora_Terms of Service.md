@@ -1,11 +1,10 @@
-<!-- START -->
 # Términos del Servicio
 <small>Última actualización: 26/08/2024</small>
 
+<!-- START START -->
 A lo largo de los siguientes términos, The Sokora Organization LLP será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 
-<!-- START -->
 La Política de Privacidad de Sokora y las Pautas Universales de la
 Comunidad de Chiissu pueden ser encontradas en los siguientes
 hipervínculos, respectivamente:
@@ -24,7 +23,7 @@ obligaciones legales. Al hacer uso de nuestro Sitio web, Bot, u otros
 productos cualesquiera operados por nosotros (*de ahora en adelante
 referenciados como \"(Los) productos\"*), usted está de acuerdo con
 estos Términos.
-<!-- END -->
+<!-- END START -->
 
 <!-- START(Minors) -->
 ## Nuestra Política respecto a los menores
@@ -227,4 +226,3 @@ Para otros propósitos cualesquiera, puede enviar un correo electrónico a
 la siguiente dirección:
 [info@sokora.org](mailto:info@sokora.org)
 <!-- END(Contact) -->
-<!-- END -->

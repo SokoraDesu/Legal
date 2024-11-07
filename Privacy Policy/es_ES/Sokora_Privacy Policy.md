@@ -1,8 +1,8 @@
-<!-- START -->
+
 # Política de Privacidad
 <small>Última actualización: 9/10/24</small>
 
-<!-- START -->
+<!-- START START -->
 A lo largo de los siguientes términos, The Sokora Organization LLP será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 
@@ -17,7 +17,7 @@ Una copia en PDF de este documento puede ser descargada desde
 
 Este documento también está disponible en Alemán, Francés, Inglés,
 Neerlandés, Ucraniano, Ruso, Afrikáans, e Hindi.
-<!-- END -->
+<!-- END START -->
 
 <!-- START(Introduction) -->
 ## Introducción
@@ -98,4 +98,3 @@ Nosotros eliminaremos sus datos cuando alguna de las siguientes aplique:
 -   Se supone que debamos eliminarlos debido a obligaciones legales.
 -   Usted elimina su cuenta desde el Panel de control o abandona todos los servidores en los que el Bot está.
 <!-- END(Retention) -->
-<!-- END -->
