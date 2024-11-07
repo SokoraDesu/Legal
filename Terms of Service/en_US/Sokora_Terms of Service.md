@@ -1,8 +1,7 @@
-<!-- START -->
 # Terms of Service
 <small>Last updated: 26/08/24</small>
 
-<!-- START -->
+<!-- START START -->
 Throughout these terms, The Sokora Organization LLP will be referred to
 as "we", "us", "our/ours" or "Sokora".
 
@@ -20,7 +19,7 @@ Through these Terms of Service *(later referred to as "Terms")*, we are
 complying to our legal obligations. By using our Website, Bot or any of
 the products operated by us *(later referred to as "(The) services")*
 you agree to these Terms.
-<!-- END -->
+<!-- END START -->
 
 <!-- START(Minors) -->
 ## Our Policy regarding minors
