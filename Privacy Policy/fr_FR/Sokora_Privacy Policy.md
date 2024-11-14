@@ -35,36 +35,38 @@ Nous ne collectons ces données que lorsque demandées par n'importe quelle auto
 
 <!-- START(Use of your Information) -->
 ## Comment nous utilisons vos informations
-Dans plusieurs pays, il y a des lois spécifiques concernant la confidentialité de vos informations. Ces lois proscrives que nous devons avoir une base juridique - une raison solide - de traiter vos informations pour les fins mentionnées précédemment – cela inclus vos informations personnelles: vos détails de compte et votre date de naissance, ainsi que les informations que vous nous avez fournies en utilisant notre plateforme: votre contenu, vos actions et votre adresse IP. Nous allons expliquer tous les fins de collecte et de traitement ci-dessous.
+Dans plusieurs pays, il y a des lois spécifiques concernant la confidentialité de vos informations. Ces lois proscrives que nous devons avoir une base juridique - une raison solide - de traiter vos informations pour les fins mentionnées précédemment – cela inclus vos informations personnelles: vos détails de compte et votre date de naissance, ainsi que les informations que vous nous avez fournies en utilisant notre plateforme: votre contenu, vos actions et votre adresse IP. 
 
-- Pour vous fournir nos services: Si vous utilisez une commande sur notre Bot, nous devons traiter certaines de vos informations pour pouvoir fonctionner correctement, tel que votre nom d'utilisateur qui sera affiché par le Bot, et quelques informations disponibles publiquement sur votre compte. Si vous utilisez notre Dashboard, nous allons collecter quelques informations sur vous afin que vous puissiez vous connecter et réaliser quelques activités et actions.
-- Pour la modération et la sécurité de la communauté: Nous utilisons vos informations pour aider nos plateformes et la plateforme Sokora en elle-même à trouver n'importe quelle informations qui est en violation de nos Conditions de Service, ou les Conditions de Service de n'importe quelle plateforme pouvant utiliser notre Bot. Quand nous recevons des complaintes provenant de n'importe quelle autorité (locale ou non), nous pouvons utiliser vos informations afin de leur les fournir.
-- Pour rentrer en contact avec vous: Quand vous créez un compte sur notre Dashboard, nous devons être en mesure de vous contacter pour n'importe quelle raison qui peut arriver à votre compte, ou à des fins de vérification. Vous pourrez aussi recevoir des messages à propos d'une mise à jour de notre Politique, telle qu'une mise à jour de nos Conditions de Service ou de notre Politique de Confidentialité. Vous pouvez aussi nous contacter si vous avez n'importe quel problème avec nos services ou tout autre question ou préoccupation. 
+Ainsi, nous userons de vos données fournies afin de:
+
+- Vous fournir nos services: Lors de l'utilisation du bot Sokora, nous devons traiter certaines de vos informations pour pouvoir fonctionner correctement, telles que votre nom d'utilisateur, qui sera affiché par le bot, ainsi que certaines données disponibles publiquement sur votre compte. Si vous utilisez notre tableau de bord, nous collecterons des informations sur vous afin que vous puissiez vous connecter et effectuer certaines actions sans gêne.
+- Assurer la modération et la sécurité de la communauté: - Assurer la modération et la sécurité de la communauté: Nous utilisons vos informations pour aider nos plateformes, y compris la plateforme Sokora elle-même, à trouver toute information en violation de nos Conditions de Service ou des plateformes utilisant notre bot. En cas de plaintes provenant de n'importe quelle autorité (locale ou non), nous pouvons utiliser vos informations afin de les leur fournir au besoin.
+- Assurer un contact avec vous: Lors de la création de votre compte sur notre 'Dashboard', nous devons être en mesure de vous contacter pour toute raison liée à votre compte ou à des fins de vérification. Vous pourrez aussi recevoir des messages à propos d'une mise à jour de notre politique, telles que nos Conditions de Service ou notre Politique de Confidentialité. Vous pouvez également nous contacter si vous avez tout problème avec nos services ou toute autre question ou préoccupation.
 <!-- END(Use of your Information) -->
 
 <!-- START(Third Parties) -->
 ## Tiers
-Nous pouvons transmettre vos informations à des tiers, par exemple:
+Nous pouvons potentiellement faire face au besoin de partager vos informations à des tiers, par exemple:
 
-- Si vous ajoutez une extension à notre Bot, nous pouvons fournir vos informations au tiers ayant développé dite extension, afin que celle-ci puisse fonctionner correctement. Lorsque vous êtes sur une plateforme dans un groupe ou espace qui utilises notre Bot avec une certaine extension activée, vous acceptez que nous fournissons vos informations à cette extension. 
+- Si vous ajoutez une extension à notre Bot, nous pouvons fournir vos informations aux tiers ayant développé dite extension, afin que celle-ci puisse fonctionner convenablement. Lorsque vous êtes sur une plateforme, un groupe ou un espace qui utilise notre application à l'aide d'une quelconque extension activée, vous acceptez de nous fournir vos informations requises aux fins d'usage de cette extension. 
 <!-- END(Third Parties) -->
 
 <!-- START(Safety of your Information) -->
 ## La sécurité de vos informations
-Vomme mentionné dans les précédents paragraphes, nous ne fournirons vos informations à **aucun** tiers n'ayant pas directement ou indirectement de lien avec nos services. 
+Comme mentionné précédemment, nous ne fournirons vos informations à **aucun** tiers sans lien direct ou indirect avec nos services.
 <!-- END(Safety of your Information) -->
 
 <!-- START(Your Rights) -->
 ## Vos droits en tant qu'utilisateur
-- C'est votre choix d'utilisez le Bot et le Dashboard ou non. Vous pouvez utilisez le Bot sans le Dashboard, et si vous n'aimez pas notre Bot, vous pouvez le retirer très facilement en l'expulsant simplement de votre groupe ou autre espace. Après que cela ce produise, nous supprimerons toutes les données que nous avons auparavant enregistré concernant cet espace, excepté celles anonymisées. 
-- Soyez conscient de quels groupes et espaces vous faites parti sur les plateformes où notre Bot est présent. Vous pouvez vérifier à travers le Dashboard s'il y a une extension malveillante là-bas. Si c'est le cas, vous pouvez quitter le groupe ou espace et aucune autre donnée de plus ne sera fournie à l'extension. 
+- C'est votre choix d'utiliser le bot et le 'Dashboard' ou non. Vous pouvez utiliser le bot sans le 'Dashboard', et si notre bot ne vous convient pas, vous pouvez le retirer très facilement en l'expulsant de votre groupe ou autre espace. Après que cela s'est produit, nous supprimerons toutes données que nous avons enregistrées concernant cet espace, excepté données anonymisées.
+- Soyez conscient des groupes et espaces dont vous faites partie sur les plateformes où notre bot est présent. Vous pouvez vérifier via notre 'Dashboard' s'il existe une extension malveillante sur la plateforme. Si tel est le cas, vous pouvez quitter le groupe ou l'espace sans pour autant enregistrer de données vous concernant dans cette extension. 
 <!-- END(Your Rights) -->
 
 <!-- START(Retention) -->
 ## Rétention de vos données
-Nous supprimerons vos données lorsque l'un de ce qui suit s'applique:
+Nous supprimerons vos données lorsque l'un des points qui suivent s'applique:
 
-- Nous ne pensons plus que vos données nous sont encore nécessaire pour une des raisons citées au-dessus.
-- Si nous devons le faire dû à des obligations légales.
-- Si vous supprimez votre compte sur le Dashboard ou quittez tous les serveurs incluants notre Bot.
+- Nous ne pensons plus que vos données nous soivent nécessaires pour une des raisons citées au-dessus.
+- Si nous devons le faire suite à des obligations légales.
+- Si vous supprimez votre compte sur notre 'Dashboard' ou quittez tous les serveurs incluants notre Bot.
 <!-- END(Retention) -->
