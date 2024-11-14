@@ -57,7 +57,7 @@ As mentioned in before paragraphs, we never provide **any** third party that doe
 <!-- START(Your Rights) -->
 ## Your rights as an user
 - It is your own choice if you use the Bot and Dashboard or not. You can use the Bot without the Dashboard, and if you don’t like our Bot, you can delete it very easily by just kicking the bot out of your group or space. After this has happened, we will delete all data and will delete all your data we already have stored, except anonymized. 
-- Be aware of what groups and spaces on the Platforms that use our bot you are in. You can check through the Dashboard or through if there are any malicious extensions in there. If this is the case, you can leave the group or space and no data will be provided to the extension anymore. 
+- Be aware of what groups and spaces on the Platforms that use our bot you are in. You can check through the Dashboard if there are any malicious extensions in there. If this is the case, you can leave the group or space and no data will be provided to the extension anymore. 
 <!-- END(Your Rights) -->
 
 <!-- START(Retention) -->
