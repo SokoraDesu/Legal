@@ -8,8 +8,8 @@ referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 La Política de Privacidad de Sokora y las Pautas Universales de la
 Comunidad de Chiissu pueden ser encontradas en los siguientes
 hipervínculos, respectivamente:
-[https://sokora.org/privacy](https://sokora.org/privacy) y
-[https://chiissu.org/guidelines](https://chiissu.org/guidelines).
+<https://sokora.org/privacy> y
+<https://chiissu.org/guidelines>.
 
 Una copia en PDF de este documento puede ser descargada desde
 <https://sokora.org/terms?language=es_ES&download=true>
@@ -18,10 +18,10 @@ Este documento también está disponible en alemán, francés, castellano,
 neerlandés, ucraniano, afrikáans, hindi e urdu.
 
 A lo largo de estos Términos del Servicio (*de ahora en adelante
-referenciados como \"Términos\"*), estamos cumpliendo nuestras
+referenciados como "Términos"*), estamos cumpliendo nuestras
 obligaciones legales. Al hacer uso de nuestro Sitio web, Bot, u otros
 productos cualesquiera operados por nosotros (*de ahora en adelante
-referenciados como \"(Los) productos\"*), usted está de acuerdo con
+referenciados como "(Los) productos"*), usted está de acuerdo con
 estos Términos.
 <!-- END START -->
 
@@ -52,6 +52,7 @@ siguiente información:
 Esta información es utilizada únicamente con fines de verificación y
 registro. Nosotros nunca venderemos ninguna de la información
 previamente mencionada a terceras partes.
+<!-- END(Services) -->
 
 <!--START(Content) -->
 ### Contenido en los Servicios
@@ -86,7 +87,6 @@ No asuminos responsabilidad alguna sobre cualquier extensión hecha con
 Sokora, y es su propia decisión el tomar parte o no en cualquier espacio
 que haga uso de extensiones.
 <!-- END(Content) -->
-<!-- END(Services) -->
 
 <!-- START(Developers) -->
 ## Desarrolladores
@@ -115,7 +115,7 @@ No debe realizar ingenieria inversa de ningún tipo a ninguno de nuestros
 Servicios, salvo que dispongas de autorización expresa de Sokora.
 <!-- END(Developers) -->
 
-<!--START(Copyright) -->
+<!-- START(Copyright) -->
 ## Copyright
 
 Nosotros respetamos a nuestros usuarios y nunca usaremos ningún
