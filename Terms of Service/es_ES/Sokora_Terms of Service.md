@@ -2,7 +2,7 @@
 <small>Última actualización: 26/08/2024</small>
 
 <!-- START START -->
-A lo largo de los siguientes términos, The Sokora Organization LLP será
+A lo largo de los siguientes términos, The Subete Organization será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 
 La Política de Privacidad de Sokora y las Pautas Universales de la
@@ -202,7 +202,7 @@ usuarios.**
 <!-- START(Disputes) -->
 ## Resolución de disputas entre usted y Sokora
 
-Actualmente, cualquier hipotética disputa entre usted y The Sokora
+Actualmente, cualquier hipotética disputa entre usted y The Subete
 Organization solo puede alcanzar una resolución informal, debido a que
 Sokora en este momento todavía se encuentra en el proceso de registro
 como empresa para la obtención de una personalidad jurídica. Tan pronto
@@ -214,11 +214,10 @@ contactarnos vía correco electrónico. Véase la siguiente sección.
 <!-- START(Contact) -->
 ## Contacto
 
-Todos los Servicios de Sokora están operados por The Sokora Organization
-LLP, informalmente establecida en Kazakhstan. Para cualquier contacto
+Todos los Servicios de Sokora están operados por The Subete Organization, informalmente establecida en Kazakhstan. Para cualquier contacto
 con propósito legal, puede usted enviar correco electrónico a:
 
-The Sokora Organization
+The Subete Organization
 <legal@sokora.org>
 Kazakhstan
 
