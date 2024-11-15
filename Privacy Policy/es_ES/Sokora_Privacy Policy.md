@@ -3,7 +3,7 @@
 <small>Última actualización: 9/10/24</small>
 
 <!-- START START -->
-A lo largo de los siguientes términos, The Sokora Organization LLP será
+A lo largo de los siguientes términos, The Subete Organization será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 
 Los Términos de Sokora y las Pautas Universales de la Comunidad de
@@ -38,8 +38,6 @@ Cuando usted usa nuestros Servicios, recopilaremos los siguientes datos
 sobre usted:
 -   Las credenciales de las cuentas de todas las Plataformas que nos proveas cuando inicies sesión.
 -   Su dirección de correo-e.
--   Su número de teléfono.
--   Su fecha de nacimiento.
 Estos datos se usarán para manejar el inicio de sesión y para fines de
 verificación.
 Adicionalmente, puede que recopilemos los siguientes datos:
