@@ -1,16 +1,13 @@
 
 # Política de Privacidad
-<small>Última actualización: 9/10/24</small>
+<small>Última actualización: 15/11/24</small>
 
 <!-- START START -->
 A lo largo de los siguientes términos, The Subete Organization será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 
-Los Términos de Sokora y las Pautas Universales de la Comunidad de
-Chiissu pueden ser encontradas en los siguientes hipervínculos,
-respectivamente:
-[https://sokora.org/terms](https://sokora.org/terms) y
-[https://chiissu.org/guidelines](https://chiissu.org/guidelines).
+Los Términos de Sokora pueden ser encontrados en el siguiente
+hipervínculo: [https://sokora.org/terms](https://sokora.org/terms).
 
 Una copia en PDF de este documento puede ser descargada desde
 [https://sokora.org/privacy?language=es_ES&download=true](https://sokora.org/terms?download=true&language=en)
