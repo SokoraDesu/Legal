@@ -13,7 +13,7 @@ respectivamente:
 [https://chiissu.org/guidelines](https://chiissu.org/guidelines).
 
 Una copia en PDF de este documento puede ser descargada desde
-[https://sokora.org/privacy?language=es_ES&download=true](https://sokora.org/terms?download=true&language=en)&language=en
+[https://sokora.org/privacy?language=es_ES&download=true](https://sokora.org/terms?download=true&language=en)
 
 Este documento también está disponible en Alemán, Francés, Inglés,
 Neerlandés, Ucraniano, Ruso, Afrikáans, e Hindi.
