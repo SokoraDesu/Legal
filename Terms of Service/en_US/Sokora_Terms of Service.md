@@ -31,7 +31,7 @@ law requires to use our product.
 <!-- END(Minors) -->
 
 <!-- START(Content) -->
-### Content on the Services
+## Content on the Services
 
 Everything you upload in a space or chat where the Bot has
 access to, in the form of text, gifs, photos, videos, files, or any
@@ -158,5 +158,5 @@ The Subete Organization
 legal@sokora.org
 Kazakhstan
 
-For other purposes, you can send an e-mail to: <info@sokora.org>
+For other purposes, you can send an e-mail to: info@sokora.org
 <!-- END(Contact) -->
