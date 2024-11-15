@@ -1,13 +1,11 @@
 # Terms of Service
-<small>Last updated: 26/08/24</small>
+<small>Last updated: 15/11/24</small>
 
 <!-- START START -->
-Throughout these terms, The Sokora Organization LLP will be referred to
+Throughout these terms, The Subete Organization will be referred to
 as "we", "us", "our/ours" or "Sokora".
 
-The Privacy Policy of Sokora and the Chiissu Universal Community
-guidelines can be found at the following links, respectively:
-<https://sokora.org/privacy> and <https://chiissu.org/guidelines>.
+The Privacy Policy of Sokora can be found at <https://sokora.org/privacy>.
 
 A PDF copy of this document can be downloaded at
 <https://sokora.org/terms?download=true&language=en_US>.
@@ -32,67 +30,32 @@ Spain, Vietnam or Venezuela, you agree to be at least the age your local
 law requires to use our product.
 <!-- END(Minors) -->
 
-<!-- START(Services) -->
-## Our Services
-
-Sokora offers multiple Services. To use the Bot, you need to log in on
-the Website using the Dashboard. By using the Sokora Dashboard, you give
-and hereby agree to us using the following information:
--   The account credentials of the platforms you want to use the  Bot on
--   Your email address
--   Your phone number
--   Your date of birth
-This information is used for verification and logging in purposes only. We will never sell any of the information mentioned above to 3rd parties.
-
 <!-- START(Content) -->
 ### Content on the Services
 
-Everything you upload to any of the following Platforms: Discord,
-Guilded, Matrix, Revolt, Telegram, Signal, Line or IRC *(later referred
-to as "(supported) Platforms")*, in a space or chat where the Bot has
+Everything you upload in a space or chat where the Bot has
 access to, in the form of text, gifs, photos, videos, files, or any
 other form of information *(later referred to as "your content")* is
 yours. When you upload your content to our Services you confirm that you
 have the rights needed to do so. Whenever you upload any content of
 yours to our Services, you give Sokora the following rights:
 -   Store and distribute your content in any way comprehensible with our purposes
--   Republish your content to other supported Platforms
 -   Sublicense your content for our cloud providers
--   Delete your content if it is against our Universal Community Guidelines if the space is used across multiple Platforms
 -   Delete your content if it is against our Terms or harmful for Sokora or its users
-Our services may contain content that is licensed by us. You are not
+
+Our Services may contain content that is licensed by us. You are not
 able to use this content for your own purposes unless this is specified
 by us.
 
 We do not take any responsibility for content placed by other people in
-guilds or Sokora Servers. Sokora does not condone or verify any content
+guilds. Sokora does not condone or verify any content
 sent by users and distributed by the Bot across the supported Platforms.
-
-We do not take any responsibility for any extension made with Sokora and
-it's your own choice if you want to take part of any space that use the
-extensions.
 <!-- END(Content) -->
-<!-- END(Services) -->
 
 <!-- START(Developers) -->
 ## Developers
 
-If you are a developer part of the Extension Development Programme
-*(later referred to as "extension developer")*, you have to follow the
-following guidelines for your extension:
--   Your extension may not condone any activity prohibited by law
--   Your extension should follow the Universal Community Guidelines
--   Your extension may not break or change anything in a space across the supported Platforms, unless the user specifies so with a command or trigger
-If any extension does not follow the guidelines mentioned above, you
-should report that extension by clicking the "Report" button in Sokora's
-Extension Marketplace.
-
-You may not copy, change, modify, sell or sublicense our Services unless
-in the form of an extension approved by Sokora. You may not sell any
-extension, unless through the Sokora Extension Marketplace.
-
-You may not copy, change or modify any extension's source code unless
-you have written permission from the extension developer.
+You may not copy, change, modify, sell or sublicense our Services.
 
 You may not reverse engineer any of our Services, unless you have
 written permission from Sokora.
@@ -112,14 +75,12 @@ to do the same thing.
 You should follow the local law when posting any of your content to the
 Services.
 
-You should follow our Universal Community Guidelines on a space with
-multiple supported Platforms, and additionally, the Terms and Community
-Guidelines of the platform you're currently on.
+You should follow the Terms and Community
+Guidelines of Discord.
 
 Don't use Sokora to take part or organize any illegal or evil
 activities. This includes, but is not limited to:
 -   Hacking or breaking the Terms of Sokora or any other platform
--   Developing or using an extension that breaks the law or the Terms
 -   Spamming, disturbing or hating on other people
 -   Send viruses or other malicious software to our Services
 
@@ -182,18 +143,18 @@ your local valuta equivalent) if the amount is higher than that.**
 As of now, disputes between you and The Sokora Organization can only be
 resolved informally, since Sokora is still in the process of registering
 as a company and getting a legal office. When that's done, this section
-gets an update. You can contact us for any dispute via e-mail. See the
+will get an update. You can contact us for any dispute via e-mail. See the
 next section.
 <!-- END(Disputes) -->
 
 <!-- START(Contact) -->
 ## Contact
 
-All Services of Sokora are operated by The Sokora Organization,
+All Services of Sokora are operated by The Subete Organization,
 informally based in Kazakhstan, with no official office right now. For
 any legal purposes you are able to send an e-mail to:
 
-The Sokora Organization
+The Subete Organization
 legal@sokora.org
 Kazakhstan
 

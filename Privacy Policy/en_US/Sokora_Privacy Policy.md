@@ -1,10 +1,10 @@
 # Privacy Policy
-<small>Last updated: 9/10/24</small>
+<small>Last updated: 15/11/24</small>
 
 <!-- START START -->
 Throughout this Policy, The Subete Organization will be referred to as “we”, “us”, “our”, or “Sokora”.
 
-The Terms of Sokora and the Chiissu Universal Community guidelines can be found at the following links: <https://sokora.org/terms> and <https://chiissu.org/guidelines>.
+The Terms of Sokora can be found at <https://sokora.org/terms>.
 
 A PDF copy of this document can be downloaded at <https://sokora.org/privacy?download=true&language=en_US>.
 
