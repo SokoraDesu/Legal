@@ -1,15 +1,14 @@
 # Términos del Servicio
-<small>Última actualización: 26/08/2024</small>
+<small>Última actualización: 15/11/2024</small>
 
 <!-- START START -->
 A lo largo de los siguientes términos, The Subete Organization será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 <!-- $$ -->
-La Política de Privacidad de Sokora y las Pautas Universales de la
-Comunidad de Chiissu pueden ser encontradas en los siguientes
-hipervínculos, respectivamente: 
+La Política de Privacidad de Sokora puede ser encontradas en el
+siguiente hipervínculo: 
 <!-- $$ -->
- <https://sokora.org/privacy> y <https://chiissu.org/guidelines>.
+ <https://sokora.org/privacy>.
 <!-- $$ -->
 Una copia en PDF de este documento puede ser descargada des de <https://sokora.org/terms?language=es_ES&download=true>
 <!-- $$ -->
@@ -37,29 +36,10 @@ Venezuela, usted acepta tener la edad mínima que las leyes de su país
 estipulan como necesaria para hacer uso de nuestro producto.
 <!-- END(Minors) -->
 
-<!-- START(Services) -->
-## Nuestros Servicios
-
-Sokora ofrece múltiples Servicios. Para usar el Bot, debe usted iniciar
-sesión en el Sitio web usando el Panel de control. Al utilizar el Panel
-de control de Sokora, usted nos proporciona y acepta que utilicemos la
-siguiente información:
--   Los credenciales de las cuentas de usuario de las plataformas en las que usted quiere usar el Bot
--   Su dirección de correo-e
--   Su número de teléfono
--   Su fecha de nacimiento
-Esta información es utilizada únicamente con fines de verificación y
-registro. Nosotros nunca venderemos ninguna de la información
-previamente mencionada a terceras partes.
-<!-- END(Services) -->
-
 <!--START(Content) -->
 ### Contenido en los Servicios
 
-Todo lo que usted suba a las siguientes Plataformas: Discord, Guilded,
-Matrix, Revolt, Telegram, Signal, Line, o IRC (*Chat de Relevo de
-Internet, o simplemente IRC*), de ahora en adelante \"*Plataformas
-(soportadas)*\", en cualquier espacio y/o chat al que el Bot tenga
+Todo lo que usted suba a un chat o espacio al que el Bot tenga
 acesso, en forma de texto, *GIFs*, imágenes, vídeos, ficheros, o
 cualquier otra forma de información, de ahora en adelante \"*su
 contenido*\", es de usted. Cuando usted sube contenido a nuestros
@@ -69,37 +49,22 @@ a nuestros Servicios, le da usted a Sokora los siguientes derechos sobre
 dicho contenido:
 <!-- $$ -->
 -   Almacenar y/o redistribuir su contenido de cualquier manera comprensible con nuestros fines.
--   Republicar su contenido en otras Plataformas soportadas.
 -   Sublicenciar su contenido para nuestros proveedores de nube
--   Eliminar su contenido si se infringen nuestras Pautas Universales de la Comunidad si el espacio se utiliza en varias plataformas.
 -   Eliminar su contenido si se infringen nuestros Términos, o si fuera dañino para Sokora o sus usuarios.
+
 Nuestros Servicios pueden contener contenido que esté licenciado por
 Nosotros. Usted no puede hacer uso de este contenido para sus propios
 propósitos, a menos que se le especifique por nuestra parte.
 <!-- $$ -->
 No nos hacemos responsables del contenido que otras personas puedan
-subir a los servidores de Sokora. Sokora no consiente ni verifica ningún
+subir a los servidores. Sokora no consiente ni verifica ningún
 contenido enviado por los usuarios y/o distribuido por el Bot por medio
 de las Plataformas (soportadas).
-<!-- $$ -->
-No asuminos responsabilidad alguna sobre cualquier extensión hecha con
-Sokora, y es su propia decisión el tomar parte o no en cualquier espacio
-que haga uso de extensiones.
 <!-- END(Content) -->
 
 <!-- START(Developers) -->
 ## Desarrolladores
 
-Si usted en un desarrollador que forme parte del Programa de Desarrollo
-de Extensiones (*de ahora en adelante referenciado como \"programador /
-desarrollador de extensiones*), debe aplicar las siguientes pautas a su
-extensión:
--   Su extensión no debe consentir ninguna actividad prohibida por ley.
--   Su extensión debe seguir las Pautas Universales de la Comunidad.
--   Su extensión no debe quebrar o modificar nada en un espacio a traves de las Plataformas soportadas, salvo cuando el usuario lo especifique mediante una invocación o un comando.
-Si cualquier extensión no sigue las pautas anteriormente mencionadas,
-deberías reportar la extensión haciendo clic en el botón \"Reportar\" en
-el Mercado de Extensiones de Sokora.
 <!-- $$ -->
 No debe copiar, cambiar, modificar, vender, o sublicenciar nuestros
 Servicios a menos que sea en forma de una extensión aprobada por Sokora.
@@ -129,14 +94,11 @@ mismo.
 Debe seguir las leyes de su región cuando publiques un contenido suyo
 cualquiera a los Servicios.
 <!-- $$ -->
-Debe seguir nuestras Pautas Universales de la Comunidad en un espacio
-con múltiples Plataformas soportadas, y, adicionalmente, los Términos y
-Pautas de la Comunidad de la plataforma en la que te encuentres.
+Debe seguir los Términos y Condiciones de Discord.
 <!-- $$ -->
 No utilice Sokora para tomar parte y/u organizar actividades malignas
 y/o ilegales cualesquiera. Esto incluye pero no se limita a:
 -   Hackear o quebrantar los Términos de Sokora o de cualquier otra plataforma
--   Desarrollar o hacer uso de una extensión que quebrante la ley o los Términos
 -   *Spamear*, molestar o atacar a otras personas
 -   Distribuir viruses informáticos u otros tipos de *software* maliciosos a nuestros Servicios
 <!-- $$ -->
