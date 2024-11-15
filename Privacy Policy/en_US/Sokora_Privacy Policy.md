@@ -2,7 +2,7 @@
 <small>Last updated: 9/10/24</small>
 
 <!-- START START -->
-Throughout this Policy, The Sokora Organization Kazakhstan will be referred to as “we,” “us,” “our,” or “Sokora.”
+Throughout this Policy, The Subete Organization will be referred to as “we”, “us”, “our”, or “Sokora”.
 
 The Terms of Sokora and the Chiissu Universal Community guidelines can be found at the following links: <https://sokora.org/terms> and <https://chiissu.org/guidelines>.
 
@@ -24,8 +24,6 @@ When you use our Services, we collect the following data:
 
 - The account credentials of all Platforms you provide when logging in
 - Your email address
-- Your phone number
-- Your date of birth
 
 This data will be used for login and verification purposes.
 
