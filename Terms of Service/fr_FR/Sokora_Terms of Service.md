@@ -5,7 +5,7 @@
 À travers ces conditions, l'organisme Sokora LLP sera référé en tant
 que "nous", "notre/nos" ou "Sokora".
 
-The Privacy Policy of Sokora and the Chiissu Universal Community
+%The Privacy Policy of Sokora and the Chiissu Universal Community
 guidelines can be found at the following links, respectively:
 <https://sokora.org/privacy> and <https://chiissu.org/guidelines>.
 
@@ -23,7 +23,7 @@ you agree to these Terms.
 
 <!-- START(Minors) -->
 ## Our Policy regarding minors
-By using our Services, you agree to be at least 13 years of age. If you
+%By using our Services, you agree to be at least 13 years of age. If you
 live in Austria, Bulgaria, Chile, Colombia, Croatia, Cyprus, The Czech
 Republic, France, Germany, Greece, Hungary, Ireland, Italy, Lithuania,
 Luxembourg, The Netherlands including The Caribbean Netherlands, Peru,
@@ -35,7 +35,7 @@ law requires to use our product.
 <!-- START(Services) -->
 ## Our Services
 
-Sokora offers multiple Services. To use the Bot, you need to log in on
+%Sokora offers multiple Services. To use the Bot, you need to log in on
 the Website using the Dashboard. By using the Sokora Dashboard, you give
 and hereby agree to us using the following information:
 -   The account credentials of the platforms you want to use the  Bot on
@@ -43,11 +43,12 @@ and hereby agree to us using the following information:
 -   Your phone number
 -   Your date of birth
 This information is used for verification and logging in purposes only. We will never sell any of the information mentioned above to 3rd parties.
+<!-- END(Services) -->
 
 <!-- START(Content) -->
-### Content on the Services
+## Content on the Services
 
-Everything you upload to any of the following Platforms: Discord,
+%Everything you upload to any of the following Platforms: Discord,
 Guilded, Matrix, Revolt, Telegram, Signal, Line or IRC *(later referred
 to as "(supported) Platforms")*, in a space or chat where the Bot has
 access to, in the form of text, gifs, photos, videos, files, or any
@@ -72,12 +73,11 @@ We do not take any responsibility for any extension made with Sokora and
 it's your own choice if you want to take part of any space that use the
 extensions.
 <!-- END(Content) -->
-<!-- END(Services) -->
 
 <!-- START(Developers) -->
 ## Developers
 
-If you are a developer part of the Extension Development Programme
+%If you are a developer part of the Extension Development Programme
 *(later referred to as "extension developer")*, you have to follow the
 following guidelines for your extension:
 -   Your extension may not condone any activity prohibited by law
@@ -101,7 +101,7 @@ written permission from Sokora.
 <!--START(Copyright) -->
 ## Copyright
 
-We respect our users and we will never use any content of the users
+%We respect our users and we will never use any content of the users
 unless we gain permission from them. We expect and encourage our users
 to do the same thing.
 <!-- END(Copyright) -->
@@ -109,7 +109,7 @@ to do the same thing.
 <!-- START(Prohibited Activities) -->
 ## Prohibited activities
 
-You should follow the local law when posting any of your content to the
+%You should follow the local law when posting any of your content to the
 Services.
 
 You should follow our Universal Community Guidelines on a space with
@@ -130,7 +130,7 @@ mail or e-mail (see "Contact")
 <!-- START(Termination) -->
 ## Termination of your use
 
-If you want to stop using Sokora, you can disconnect your accounts of
+%If you want to stop using Sokora, you can disconnect your accounts of
 the supported platforms that you use from the service. The Bot will
 automatically leave any spaces you own.
 
@@ -145,7 +145,7 @@ you can contact us at any time. See "Contact" for more information.
 <!-- START("AS-IS") -->
 ## Service "AS IS"
 
-**Sokora makes no express or implied warranties about the Services. Our
+%**Sokora makes no express or implied warranties about the Services. Our
 Services are provided "AS IS". We hereby disclaim all implied
 warranties, including any warranty of merchantability and warranty of
 fitness for a particular purpose.
@@ -154,7 +154,7 @@ fitness for a particular purpose.
 <!-- START(Limitation of Liability) -->
 ## Limitation of Liability
 
-**Sokora does not exclude liability where prohibited. In countries where
+%**Sokora does not exclude liability where prohibited. In countries where
 these forms of limitation is prohibited, we shall only be responsible to
 you and your loss.**
 
@@ -179,7 +179,7 @@ your local valuta equivalent) if the amount is higher than that.**
 <!-- START(Disputes) -->
 ## Resolve disputes between you and Sokora
 
-As of now, disputes between you and The Sokora Organization can only be
+%As of now, disputes between you and The Sokora Organization can only be
 resolved informally, since Sokora is still in the process of registering
 as a company and getting a legal office. When that's done, this section
 gets an update. You can contact us for any dispute via e-mail. See the
@@ -189,7 +189,7 @@ next section.
 <!-- START(Contact) -->
 ## Contact
 
-All Services of Sokora are operated by The Sokora Organization,
+%All Services of Sokora are operated by The Sokora Organization,
 informally based in Kazakhstan, with no official office right now. For
 any legal purposes you are able to send an e-mail to:
 
