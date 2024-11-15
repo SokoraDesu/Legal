@@ -6,18 +6,18 @@
 <!-- START START -->
 In deze Algemene Voorwaarden zal The Sokora Organization LLP aangeduid
 worden als "wij", "ons/onze" of "Sokora".
-
+<!-- $$ -->
 Het Privacybeleid van Sokora en de Algemene Gebruikersrichtlijnen van
 Chiissu kunnen respectievelijk op de volgende websites gevonden worden:
 <https://sokora.org/privacy> en <https://chiissu.org/guidelines>.
-
+<!-- $$ -->
 Een PDF-kopie van dit document kan hier gedownload worden:
 
 https://sokora.org/terms?download=true&language=nl_NL.
-
+<!-- $$ -->
 Dit document is ook beschikbaar in het Engels, Duits, Frans, Spaans,
 Oekraïens, Afrikaans, Hindi en Urdu.
-
+<!-- $$ -->
 Door middel van deze Algemene Voorwaarden (hierna aangeduid als
 "Voorwaarden"), voldoen we aan onze wettelijke verplichtingen. Als u
 onze Website, Bot of enig ander product dat gemaakt is door ons of dat
@@ -45,6 +45,7 @@ Sokora biedt meerdere diensten. Om de Bot te gebruiken, moet u inloggen
 op de Website door middel van het Dashboard. Als u het Sokora Dashboard
 gebruikt, geeft u ons toestemming om de volgende informatie te
 gebruiken:
+<!-- $$ -->
 -   De accountgegevens van de/het platform(s) waarop u de Bot wilt gebruiken
 -   Uw e-mailadres
 -   Uw telefoonnummer
@@ -52,6 +53,7 @@ gebruiken:
 Deze informatie wordt alleen gebruikt om u te verifiëren en om te zorgen
 dat u in kunt loggen. Wij zullen deze informatie nooit verkopen aan
 derden of andere partijen.
+<!-- END(Diensten) -->
 
 <!-- START(Content) -->
 ### Content op onze Diensten
@@ -72,16 +74,15 @@ naar onze Diensten, geeft u Sokora de volgende rechten:
 Onze Diensten kunnen inhoud bevatten die door ons in licentie is
 gegeven. U kunt deze inhoud niet voor uw eigen doeleinden gebruiken,
 tenzij dit door ons is aangegeven.
-
+<!-- $$ -->
 Wij nemen geen verantwoordelijkheid voor content geplaatst door onze
 gebruikers. Sokora onderschrijft noch verifiëert enige content geplaatst
 door gebruikers en verspreid door de Bot over de ondersteunde Platforms.
-
+<!-- $$ -->
 We nemen geen verantwoordelijkheid voor extensies die voor Sokora zijn
 gemaakt en u kunt zelf kiezen of u deel wilt nemen aan een ruimte waarin
 de extensies worden gebruikt.
 <!-- END(Content) -->
-<!-- END(Diensten) -->
 
 <!-- START(Ontwikkelaars) -->
 ## Voor ontwikkelaars
@@ -95,20 +96,20 @@ volgende richtlijnen volgen voor uw extensie:
 Als een extensie niet voldoet aan de bovenstaande richtlijnen, moet u
 deze extensie rapporteren door te klikken op de knop \"Rapporteren\" in
 Sokora's Extensiemarktplaats.
-
+<!-- $$ -->
 U mag onze diensten niet kopiëren, wijzigen, aanpassen, verkopen of in
 sublicentie geven, tenzij in de vorm van een door Sokora goedgekeurde
 extensie. U mag geen extensies verkopen, tenzij via de Extension Marketplace.
-
+<!-- $$ -->
 U mag de broncode van een extensie niet kopiëren, wijzigen of aanpassen,
 tenzij u geschreven toestemming hebt van de ontwikkelaar van de
 extensie.
-
+<!-- $$ -->
 U mag geen van onze diensten reverse engineeren of helpen bij reverse
 engineering, tenzij u geschreven toestemming heeft van Sokora.
 <!-- END(Ontwikkelaars) -->
 
-<!--START(Copyright) -->
+<!-- START(Copyright) -->
 ## Copyright
 
 We respecteren onze gebruikers en we zullen nooit inhoud van gebruikers
@@ -121,12 +122,12 @@ gebruikers en moedigen onze gebruikers aan om hetzelfde te doen.
 
 U moet de wetgeving in uw land volgen bij het plaatsen van uw content op
 de Diensten.
-
+<!-- $$ -->
 U moet onze Algemene Gebruikersrichtlijnen volgen in een ruimte met
 meerdere ondersteunde platforms en bijkomstig de Algemene Voorwaarden en
 Gebruikersrichtlijnen van het platform wat u momenteel aan het gebruiken
 bent.
-
+<!-- $$ -->
 Gebruik Sokora niet om deel te nemen aan illegale of kwaadaardige
 activiteiten of deze te organiseren. Dit omvat, maar is niet beperkt
 tot:
@@ -134,7 +135,7 @@ tot:
 -   Een extensie ontwikkelen of gebruiken die de wet of de Voorwaarden overtreedt
 -   Andere mensen storen, spammen of pesten
 -   Virussen of andere kwaardaardige content op of naar onze Diensten sturen
-
+<!-- $$ -->
 Als u iemand ontdekt die deze richtlijnen overtreedt, neem dan contact
 met ons op via e-mail of post (zie \"Contact\").
 <!-- END(Prohibited Activities) -->
@@ -143,7 +144,7 @@ met ons op via e-mail of post (zie \"Contact\").
 ## Beëindiging van uw gebruik
 
 Als u wilt stoppen met het gebruik van Sokora, kunt u uw accounts van de ondersteunde platforms die u gebruikt loskoppelen van de service. De Bot zal automatisch alle ruimtes die u bezit verlaten.
-
+<!-- $$ -->
 In overeenstemming met de wet hebben wij het recht om uw account op elk gewenst moment te beëindigen als u zich niet aan de wet of onze richtlijnen houdt, of als u Sokora in geen enkele ruimte hebt en twee jaar lang niet hebt ingelogd op het dashboard. Als dit gebeurt of gaat gebeuren, sturen we u een e-mail met meer informatie. Als u denkt dat we een fout hebben gemaakt, kunt u altijd contact met ons opnemen. Zie "Contact" voor meer informatie.
 <!-- END(Beëindiging) -->
 
@@ -162,26 +163,26 @@ verkoopbaarheid en garantie van geschiktheid voor een bepaald doel.**
 **Sokora sluit aansprakelijkheid niet uit waar dit verboden is. In
 landen waar deze vormen van beperking verboden is, zijn wij alleen
 verantwoordelijk voor u en uw verlies.**
-
+<!-- $$ -->
 **De informatie op onze Diensten wordt alleen ter informatie beschikbaar
 gesteld. Er kan geen aansprakelijkheid worden aanvaard voor deze
 informatie. Alle informatie waarop u vertrouwt, dient op eigen risico te
 worden genomen.**
-
+<!-- $$ -->
 **In landen waar beperking van aansprakelijkheid is toegestaan, is
 Sokora niet aansprakelijk voor enige directe, indirecte, incidentele
 schade, gevolgschade of speciale schade, met inbegrip van maar niet
 beperkt tot winstderving, bedrijfsonderbreking of verlies van gegevens,
 voortvloeiend uit of in verband met producten, diensten of
 overeenkomsten geleverd door Sokora.**
-
+<!-- $$ -->
 **Met uitzondering van de oorzaken van aansprakelijkheid die we niet
 kunnen uitsluiten in overeenstemming met de wet zoals hierboven
 beschreven, beperken we onze aansprakelijkheid jegens u tot het bedrag
 dat u ons drie (3) maanden voordat je een claim hebt ingediend hebt
 betaald; of 100 USD (of uw lokale valuta equivalent) als het bedrag
 hoger is dan dat.**
-
+<!-- $$ -->
 **Wij zijn niet aansprakelijk voor het gedrag van onze gebruikers.**
 
 <!-- END(Limitation of Liability) -->
@@ -204,10 +205,11 @@ Alle diensten van Sokora worden geëxploiteerd door The Sokora
 Organization, informeel gevestigd in Kazachstan met op dit moment geen
 officiëel kantoor, maar voor alle juridische doeleinden kunt u voor nu
 een e-mail sturen naar:
-
+<!-- $$ -->
 The Sokora Organization
 legal@sokora.org
 Kazachstan
-
+<!-- $$ -->
+<!-- $$ -->
 Voor andere doeleinden kunt u een e-mail sturen naar: <info@sokora.org>
 <!-- END(Contact) -->
