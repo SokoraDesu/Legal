@@ -61,7 +61,7 @@ You may not reverse engineer any of our Services, unless you have
 written permission from Sokora.
 <!-- END(Developers) -->
 
-<!--START(Copyright) -->
+<!-- START(Copyright) -->
 ## Copyright
 
 We respect our users and we will never use any content of the users
