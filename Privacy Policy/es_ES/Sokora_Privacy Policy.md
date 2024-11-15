@@ -5,13 +5,16 @@
 <!-- START START -->
 A lo largo de los siguientes términos, The Subete Organization será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
-
+<!-- $$ -->
+<!-- $$ -->
 Los Términos de Sokora pueden ser encontrados en el siguiente
-hipervínculo: [https://sokora.org/terms](https://sokora.org/terms).
-
+hipervínculo: <https://sokora.org/terms>.
+<!-- $$ -->
+<!-- $$ -->
 Una copia en PDF de este documento puede ser descargada desde
-[https://sokora.org/privacy?language=es_ES&download=true](https://sokora.org/terms?download=true&language=en)
-
+<https://sokora.org/terms?download=true&language=en>
+<!-- $$ -->
+<!-- $$ -->
 Este documento también está disponible en Alemán, Francés, Inglés,
 Neerlandés, Ucraniano, Ruso, Afrikáans, e Hindi.
 <!-- END START -->
@@ -23,7 +26,8 @@ Desde Sokora, es parte de nuestra misión mantener sus datos seguros.
 Creemos que su privacidad es muy importante, y por ello asumiremos toda
 nuestra responsabilidad por sus datos. Para ti, esto significa que nunca
 venderemos sus datos a ningún tercero.
-
+<!-- $$ -->
+<!-- $$ -->
 Al hacer uso de cualquiera de nuestros Servicios, está de acuerdo con
 esta Política, tal y como mencionan nuestros Términos del Servicio.
 <!-- END(Introduction) -->
@@ -56,7 +60,7 @@ detalles de su cuenta de usuario y su fecha de nacimiento, y la
 información que nos provees al usar nuestra Plataforma: su contenido,
 sus acciones, y su dirección IP. Vamos a explicar todos los propósitos
 para recopilar sus datos a continuación.
-
+<!-- $$ -->
 -   Para proveerle nuestros servicios a usted: si utiliza un comando de nuestro Bot, necesitamos procesar cierta información sobre usted para que el Bot funcione correctamente, como su nombre de usuario que se mostrará al Bot, y algunas credenciales públicamente disponibles en su cuenta. Si utiliza el Panel, necesitaremos recopilar alguna información para que usted pueda tener la capacidad de iniciar sesión y realizar ciertas actividades y acciones.
 -   Para fines de moderación y seguridad de la comunidad: Usamos su información para ayudar a nuestras Plataformas y a la propia Plataforma Sokora a encontrar cualquier información que se encuentre en violación de nuestros Términos del Servicio, o los Términos del Servicio de cualquier Plataforma en la que nuestro Bot pueda ser usado. Cuando recibamos cualquier reporte de una autoridad local o de cualquier otro tipo, puede que usemos su información para proveérsela a ellos.
 -   Para ponernos en contacto contigo: Cuando cree su cuenta en el Panel, necesitamos poder contactarle para cualquier cosa que pueda suceder con su cuenta, o con fines de verificación. Puede que también reciba mensajes sobre una actualización en nuestras políticas, como una actualización a nuestros Términos o Política de Privacidad. Usted también puede contactarnos si tiene cualquier problema con nuestros Servicios o cualquier otra pregunta o inquietud.
@@ -66,7 +70,7 @@ para recopilar sus datos a continuación.
 ## Terceras partes
 
 Podemos transmitir su información a terceros, por ejemplo:
-
+<!-- $$ -->
 -   Si usted añade una extensión a nuestro Bot, puede que proveamos su información al tercero que ha desarrollado dicha extensión, para permitir que la extensión funcione correctamente. Cuando está en una Plataforma en un grupo o espacio que usa el Bot con alguna extensión habilitada, está de acuerdo con que proveamos su información a esa extensión.
 <!-- END(Third Parties) -->
 
@@ -88,7 +92,7 @@ indirecta con nuestros Servicios.
 ## Retención de sus datos
 
 Nosotros eliminaremos sus datos cuando alguna de las siguientes aplique:
-
+<!-- $$ -->
 -   Ya no consideramos sus datos necesarios por las razones anteriormente mencionadas.
 -   Se supone que debamos eliminarlos debido a obligaciones legales.
 -   Usted elimina su cuenta desde el Panel de control o abandona todos los servidores en los que el Bot está.
