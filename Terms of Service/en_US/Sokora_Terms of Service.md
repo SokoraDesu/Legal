@@ -99,7 +99,7 @@ Conform the law, we have all right to terminate your account at any
 given time if you don't follow the law or our guidelines, or if you
 don't have Sokora in any space and haven't logged in on the dashboard
 for two years. If this happens or is about to happen, we'll send you an
-e- mail with more information. If you think that we have made a mistake,
+e-mail with more information. If you think that we have made a mistake,
 you can contact us at any time. See "Contact" for more information.
 <!-- END(Termination) -->
 
