@@ -36,7 +36,7 @@ Venezuela, usted acepta tener la edad mínima que las leyes de su país
 estipulan como necesaria para hacer uso de nuestro producto.
 <!-- END(Minors) -->
 
-<!--START(Content) -->
+<!-- START(Content) -->
 ### Contenido en los Servicios
 
 Todo lo que usted suba a un chat o espacio al que el Bot tenga
