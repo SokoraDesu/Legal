@@ -7,8 +7,7 @@ A lo largo de los siguientes términos, The Subete Organization será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 <!-- $$ -->
 <!-- $$ -->
-Los Términos de Sokora pueden ser encontrados en el siguiente
-hipervínculo: <https://sokora.org/terms>.
+Los Términos de Sokora se pueden encontrar en <https://sokora.org/terms>.
 <!-- $$ -->
 <!-- $$ -->
 Una copia en PDF de este documento puede ser descargada desde
