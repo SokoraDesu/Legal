@@ -5,21 +5,18 @@
 A lo largo de los siguientes términos, The Subete Organization será
 referenciaca como "nosotros", "nuestro(s)" o "Sokora".
 <!-- $$ -->
-La Política de Privacidad de Sokora puede ser encontradas en el
-siguiente hipervínculo: 
+La Política de Privacidad de Sokora se puede encontrar en <https://sokora.org/privacy>.
 <!-- $$ -->
- <https://sokora.org/privacy>.
+Una copia en PDF de este documento puede ser descargada desde <https://sokora.org/terms?language=es_ES&download=true>
 <!-- $$ -->
-Una copia en PDF de este documento puede ser descargada des de <https://sokora.org/terms?language=es_ES&download=true>
-<!-- $$ -->
-Este documento también está disponible en alemán, francés, castellano,
-neerlandés, ucraniano, afrikáans, hindi e urdu.
+Este documento también está disponible en Alemán, Francés, Inglés,
+Neerlandés, Ucraniano, Afrikáans, Hindi, y Urdu.
 <!-- $$ -->
 A lo largo de estos Términos del Servicio (*de ahora en adelante
 referenciados como "Términos"*), estamos cumpliendo nuestras
 obligaciones legales. Al hacer uso de nuestro Sitio web, Bot, u otros
-productos cualesquiera operados por nosotros (*de ahora en adelante
-referenciados como "(Los) productos"*), usted está de acuerdo con
+servicios cualesquiera operados por nosotros (*de ahora en adelante
+referenciados como "(Los) servicios"*), usted está de acuerdo con
 estos Términos.
 <!-- END START -->
 
@@ -41,15 +38,15 @@ estipulan como necesaria para hacer uso de nuestro producto.
 
 Todo lo que usted suba a un chat o espacio al que el Bot tenga
 acesso, en forma de texto, *GIFs*, imágenes, vídeos, ficheros, o
-cualquier otra forma de información, de ahora en adelante \"*su
-contenido*\", es de usted. Cuando usted sube contenido a nuestros
+cualquier otra forma de información, (de ahora en adelante "*Su
+contenido*"), es suyo. Cuando usted sube contenido a nuestros
 Servicios, usted está confirmando que dispone de los derechos necesarios
 para dicha acción. Cuando usted suba cualquier contenido de su propiedad
 a nuestros Servicios, le da usted a Sokora los siguientes derechos sobre
 dicho contenido:
 <!-- $$ -->
--   Almacenar y/o redistribuir su contenido de cualquier manera comprensible con nuestros fines.
--   Sublicenciar su contenido para nuestros proveedores de nube
+-   Almacenar y redistribuir su contenido de cualquier manera comprensible con nuestros fines.
+-   Sublicenciar su contenido para nuestros proveedores de nube.
 -   Eliminar su contenido si se infringen nuestros Términos, o si fuera dañino para Sokora o sus usuarios.
 
 Nuestros Servicios pueden contener contenido que esté licenciado por
@@ -66,23 +63,15 @@ de las Plataformas (soportadas).
 ## Desarrolladores
 
 <!-- $$ -->
-No debe copiar, cambiar, modificar, vender, o sublicenciar nuestros
-Servicios a menos que sea en forma de una extensión aprobada por Sokora.
-No debe vender ninguna extensión, salvo a través del Mercado de
-Extensiones de Sokora.
+No debe copiar, cambiar, modificar, vender, o sublicenciar nuestros Servicios.
 <!-- $$ -->
-No debe copiar, alterar, o modificar el código fuente de ninguna
-extensión salvo que dispongas de autorización expresa del desarrollador
-de la extensión.
-<!-- $$ -->
-No debe realizar ingenieria inversa de ningún tipo a ninguno de nuestros
-Servicios, salvo que dispongas de autorización expresa de Sokora.
+No debe realizar ingenieria inversa de ningún tipo a ninguno de nuestros Servicios, salvo que disponga de autorización expresa de Sokora.
 <!-- END(Developers) -->
 
 <!-- START(Copyright) -->
 ## Copyright
 
-Nosotros respetamos a nuestros usuarios y nunca usaremos ningún
+Respetamos a nuestros usuarios y nunca usaremos ningún
 contenido de los usuarios salvo que recibamos autorización expresa de
 ellos mismos. Esperamos y motivamos a nuestros usuarios a hacer lo
 mismo.
@@ -91,19 +80,20 @@ mismo.
 <!-- START(Prohibited Activities) -->
 ## Actividades prohibidas
 
-Debe seguir las leyes de su región cuando publiques un contenido suyo
+Debe seguir las leyes de su región cuando publique un contenido suyo
 cualquiera a los Servicios.
 <!-- $$ -->
 Debe seguir los Términos y Condiciones de Discord.
 <!-- $$ -->
-No utilice Sokora para tomar parte y/u organizar actividades malignas
-y/o ilegales cualesquiera. Esto incluye pero no se limita a:
--   Hackear o quebrantar los Términos de Sokora o de cualquier otra plataforma
--   *Spamear*, molestar o atacar a otras personas
--   Distribuir viruses informáticos u otros tipos de *software* maliciosos a nuestros Servicios
+No utilice Sokora para tomar parte u organizar actividades malignas
+o ilegales cualesquiera. Esto incluye pero no se limita a:
+
+-   *Hackear* o quebrantar los Términos de Sokora o de cualquier otra plataforma.
+-   *Spamear*, molestar o atacar a otras personas.
+-   Distribuir viruses informáticos u otros tipos de *software* malicioso a nuestros Servicios.
 <!-- $$ -->
-Si encuentras a alguien quebrantando estas Pautas, por favor contáctanos
-por correo o por correo-e (véase \"Contacto\")
+Si encuentra a alguien quebrantando estas Pautas, por favor contáctanos
+por correo o por correo-e (véase "Contacto")
 <!-- END(Prohibited Activities) -->
 
 <!-- START(Termination) -->
@@ -119,14 +109,14 @@ cualquier momento si usted no sigue la ley o nuestras pautas, o si no
 tiene Sokora en ningún espacio y no ha iniciado sesión por dos (2) años.
 Si esto sucede o está a punto de suceder, le enviaremos un correo-e con
 más información. Si cree que cometimos un error, puede contactarnos en
-cualquier momento. Véase \"Conacto\" para más información.
+cualquier momento. Véase "Conacto" para más información.
 <!-- END(Termination) -->
 
 <!-- START("AS-IS") -->
 ## Servicio "TAL CUAL"
 
 **Sokora no ofrece garantías expresas ni implícitas sobre los Servicios.
-Nuestros Servicios se proporcionan \"TAL CUAL\". Renunciamos a todas las
+Nuestros Servicios se proporcionan "TAL CUAL". Renunciamos a todas las
 garantías implícitas, incluyendo cualquier garantía de comerciabilidad y
 de adecuación para un propósito específico.**
 <!-- END("AS-IS") -->
@@ -140,7 +130,7 @@ responsables por usted y su pérdida.**
 <!-- $$ -->
 **La información en nuestros Servicios se proporciona únicamente con
 fines informativos. No se debe tomar responsabilidad por esta
-información. Cualquier información en la que confíes será bajo su propio
+información. Cualquier información en la que confíe será bajo su propio
 riesgo.**
 <!-- $$ -->
 **En países donde se permite la limitación de responsabilidad, Sokora no
@@ -163,12 +153,11 @@ usuarios.**
 <!-- START(Disputes) -->
 ## Resolución de disputas entre usted y Sokora
 
-Actualmente, cualquier hipotética disputa entre usted y The Subete
+Actualmente, las disputas entre usted y The Subete
 Organization solo puede alcanzar una resolución informal, debido a que
-Sokora en este momento todavía se encuentra en el proceso de registro
+Sokora todavía está en proceso de registro
 como empresa para la obtención de una personalidad jurídica. Tan pronto
-como dicho registro sea logrado, esta sección será actualizada con la
-información correspondiente. En caso de disputa, puede usted
+como se obtenga dicho registro, esta sección será actualizada. En caso de disputa, puede usted
 contactarnos vía correco electrónico. Véase la siguiente sección.
 <!-- END(Disputes) -->
 
@@ -182,7 +171,5 @@ The Subete Organization <!-- $$ -->
 <legal@sokora.org> <!-- $$ -->
 Kazakhstan
 <!-- $$ -->
-Para otros propósitos cualesquiera, puede enviar un correo electrónico a
-la siguiente dirección:
-info@sokora.org
+Para otros propósitos cualesquiera, puede enviar un correo electrónico a: <info@sokora.org>
 <!-- END(Contact) -->
