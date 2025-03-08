@@ -109,7 +109,7 @@ you can contact us at any time. See "Contact" for more information.
 **Sokora makes no express or implied warranties about the Services. Our
 Services are provided "AS IS". We hereby disclaim all implied
 warranties, including any warranty of merchantability and warranty of
-fitness for a particular purpose.
+fitness for a particular purpose.**
 <!-- END("AS-IS") -->
 
 <!-- START(Limitation of Liability) -->
@@ -140,7 +140,7 @@ your local valuta equivalent) if the amount is higher than that.**
 <!-- START(Disputes) -->
 ## Resolve disputes between you and Sokora
 
-As of now, disputes between you and The Sokora Organization can only be
+As of now, disputes between you and The Subete Organization can only be
 resolved informally, since Sokora is still in the process of registering
 as a company and getting a legal office. When that's done, this section
 will get an update. You can contact us for any dispute via e-mail. See the
@@ -153,10 +153,10 @@ next section.
 All Services of Sokora are operated by The Subete Organization,
 informally based in Kazakhstan, with no official office right now. For
 any legal purposes you are able to send an e-mail to:
-
-The Subete Organization
-legal@sokora.org
+<!-- $$ -->
+The Subete Organization <!-- $$ -->
+<legal@sokora.org> <!-- $$ -->
 Kazakhstan
-
+<!-- $$ -->
 For other purposes, you can send an e-mail to: info@sokora.org
 <!-- END(Contact) -->
