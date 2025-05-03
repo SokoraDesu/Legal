@@ -3,8 +3,7 @@
 <small>Última actualización: 15/11/24</small>
 
 <!-- START START -->
-A lo largo de los siguientes términos, The Subete Organization será
-referenciaca como "nosotros", "nuestro(s)" o "Sokora".
+A lo largo de los siguientes términos, The Subete Organization será referenciada como "nosotros", "nuestro(s)" o "Sokora".
 <!-- $$ -->
 <!-- $$ -->
 Los Términos de Sokora se pueden encontrar en <https://sokora.org/terms>.
