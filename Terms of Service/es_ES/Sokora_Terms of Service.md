@@ -2,8 +2,7 @@
 <small>Última actualización: 15/11/2024</small>
 
 <!-- START START -->
-A lo largo de los siguientes términos, The Subete Organization será
-referenciaca como "nosotros", "nuestro(s)" o "Sokora".
+A lo largo de los siguientes términos, The Subete Organization será referenciada como "nosotros", "nuestro(s)" o "Sokora".
 <!-- $$ -->
 La Política de Privacidad de Sokora se puede encontrar en <https://sokora.org/privacy>.
 <!-- $$ -->
@@ -37,7 +36,7 @@ estipulan como necesaria para hacer uso de nuestro producto.
 ### Contenido en los Servicios
 
 Todo lo que usted suba a un chat o espacio al que el Bot tenga
-acesso, en forma de texto, *GIFs*, imágenes, vídeos, ficheros, o
+acceso, en forma de texto, *GIFs*, imágenes, vídeos, ficheros, o
 cualquier otra forma de información, (de ahora en adelante "*Su
 contenido*"), es suyo. Cuando usted sube contenido a nuestros
 Servicios, usted está confirmando que dispone de los derechos necesarios
@@ -65,7 +64,7 @@ de las Plataformas (soportadas).
 <!-- $$ -->
 No debe copiar, cambiar, modificar, vender, o sublicenciar nuestros Servicios.
 <!-- $$ -->
-No debe realizar ingenieria inversa de ningún tipo a ninguno de nuestros Servicios, salvo que disponga de autorización expresa de Sokora.
+No debe realizar ingeniería inversa de ningún tipo a ninguno de nuestros Servicios, salvo que disponga de autorización expresa de Sokora.
 <!-- END(Developers) -->
 
 <!-- START(Copyright) -->
@@ -90,9 +89,9 @@ o ilegales cualesquiera. Esto incluye pero no se limita a:
 
 -   *Hackear* o quebrantar los Términos de Sokora o de cualquier otra plataforma.
 -   *Spamear*, molestar o atacar a otras personas.
--   Distribuir viruses informáticos u otros tipos de *software* malicioso a nuestros Servicios.
+-   Distribuir víruses informáticos u otros tipos de *software* malicioso a nuestros Servicios.
 <!-- $$ -->
-Si encuentra a alguien quebrantando estas Pautas, por favor contáctanos
+Si encuentra a alguien quebrantando estas Pautas, por favor contáctenos
 por correo o por correo-e (véase "Contacto")
 <!-- END(Prohibited Activities) -->
 
@@ -109,7 +108,7 @@ cualquier momento si usted no sigue la ley o nuestras pautas, o si no
 tiene Sokora en ningún espacio y no ha iniciado sesión por dos (2) años.
 Si esto sucede o está a punto de suceder, le enviaremos un correo-e con
 más información. Si cree que cometimos un error, puede contactarnos en
-cualquier momento. Véase "Conacto" para más información.
+cualquier momento. Véase "Contacto" para más información.
 <!-- END(Termination) -->
 
 <!-- START("AS-IS") -->
@@ -158,14 +157,13 @@ Organization solo puede alcanzar una resolución informal, debido a que
 Sokora todavía está en proceso de registro
 como empresa para la obtención de una personalidad jurídica. Tan pronto
 como se obtenga dicho registro, esta sección será actualizada. En caso de disputa, puede usted
-contactarnos vía correco electrónico. Véase la siguiente sección.
+contactarnos vía correo electrónico. Véase la siguiente sección.
 <!-- END(Disputes) -->
 
 <!-- START(Contact) -->
 ## Contacto
 
-Todos los Servicios de Sokora están operados por The Subete Organization, informalmente establecida en Kazakhstan. Para cualquier contacto
-con propósito legal, puede usted enviar correco electrónico a:
+Todos los Servicios de Sokora están operados por The Subete Organization, informalmente establecida en Kazakhstan. Para cualquier contacto con propósito legal, puede usted enviar un correo electrónico a:
 <!-- $$ -->
 The Subete Organization <!-- $$ -->
 <legal@sokora.org> <!-- $$ -->
